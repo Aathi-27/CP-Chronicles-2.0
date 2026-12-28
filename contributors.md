@@ -3,7 +3,7 @@
 Add your details below in the exact format shown in the example comment before opening your first Pull Request.
 
 
-January Phase Cotributors
+January Phase Contributors
 
 | Name | GitHub ID | College Name |
 | :--- | :--- | :--- |

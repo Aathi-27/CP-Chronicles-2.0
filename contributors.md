@@ -2,6 +2,18 @@
 
 Add your details below in the exact format shown in the example comment before opening your first Pull Request.
 
+
+January Phase Cotributors
+
+| Name | GitHub ID | College Name |
+| :--- | :--- | :--- |
+
+<!-- ADD ABOVE THIS -->
+<!-- example | Your Name | your-github-username | Your College Name | -->
+
+--------------------------------------------------------------------------------------------------------------
+December Phase Contributors
+
 | Name | GitHub ID | College Name |
 | :--- | :--- | :--- |
 | Aditri Singh | Aditri-web | NIT Agartala |

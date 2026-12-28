@@ -7,6 +7,7 @@ January Phase Contributors
 
 | Name | GitHub ID | College Name |
 | :--- | :--- | :--- |
+| Krish| KRISHH-33| IIIT Allahbad |
 
 <!-- ADD ABOVE THIS -->
 <!-- example | Your Name | your-github-username | Your College Name | -->

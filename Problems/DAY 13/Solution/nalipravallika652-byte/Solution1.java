@@ -1,6 +1,6 @@
 /*
  * Problem: Beautiful Arrangement (Day 13 - Problem 1)
- 
+ *
  * Approach:
  * We use backtracking to build all valid permutations position by position (from 1 to n).
  * We maintain a boolean array `visited` to keep track of which numbers from 1 to n

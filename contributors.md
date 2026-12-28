@@ -6,7 +6,7 @@ Add your details below in the exact format shown in the example comment before o
 January Phase Contributors
 
 | Name | GitHub ID | College Name |
-| :--- | :--- | :--- |
+| Nali Pravallika | nalipravallika652-byte | Anil Neerukonda Institute of Technology and Sciences |
 
 <!-- ADD ABOVE THIS -->
 <!-- example | Your Name | your-github-username | Your College Name | -->

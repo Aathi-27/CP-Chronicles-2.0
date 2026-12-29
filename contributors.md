@@ -6,7 +6,7 @@ Add your details below in the exact format shown in the example comment before o
 January Phase Contributors
 
 | Name | GitHub ID | College Name |
-| :--- | :--- | :--- 
+| :--- | :--- | :---  |
 | Sumit Patil | sumitjp07 | Pimpri-Chinchwad University, Pune  |
 
 <!-- ADD ABOVE THIS -->

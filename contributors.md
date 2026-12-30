@@ -113,6 +113,7 @@ December Phase Contributors
 | Dishan Mohil | DishanMohil |IIIT Allahabad |
 | Neer Patel | neerpatel2255 | VIT Chennai |
 | Sameer | s4meer-dev | KLH University |
+| Soumil Sawant | Soumils31 | IIIT Allahabad |
 
 
 <!-- ADD ABOVE THIS -->

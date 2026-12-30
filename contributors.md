@@ -7,7 +7,18 @@ January Phase Contributors
 
 | Name | GitHub ID | College Name |
 | :--- | :--- | :--- |
-
+| Nali Pravallika | nalipravallika652-byte | Anil Neerukonda Institute of Technology and Sciences |
+| Sameer Pinjari | samalpha4 | IIIT Allahabad |
+| Krish| KRISHH-33| IIIT Allahbad |
+| Aditya Dhaked| dhkd-aditya | IIIT Jabalpur |
+| Sumit Patil | sumitjp07 | Pimpri-Chinchwad University, Pune |
+| Riddhi Lahoti | riddhilahoti-12 | KLH University , Hyderabad |
+| Sameer | s4meer-dev | KLH University |
+| Saurav Kumar Singh | sauravkrsingh19 | KIIT |
+| Saurabh Kumar Verma | heysaurabhdev-tech | IIIT Allahabad |
+| Sanvi Sanjeev Chavan | sanvichavan115-png | Universal AI University |
+| Paritosh Kushwaha | kparitosh07 | Ajay Kumar Garg Engineering College Ghaziabad |
+| Lakshana Devi M. | lakshanadevi70 | St. Joseph's Institute of Technology|
 <!-- ADD ABOVE THIS -->
 <!-- example | Your Name | your-github-username | Your College Name | -->
 
@@ -102,6 +113,7 @@ December Phase Contributors
 | Dishan Mohil | DishanMohil |IIIT Allahabad |
 | Neer Patel | neerpatel2255 | VIT Chennai |
 | Sameer | s4meer-dev | KLH University |
-| Paritosh Kushwaha | kparitosh07 | Ajay Kumar Garg Engineering College Ghaziabad |
+
+
 <!-- ADD ABOVE THIS -->
 <!-- example | Your Name | your-github-username | Your College Name | -->

@@ -7,8 +7,8 @@ January Phase Contributors
 
 | Name | GitHub ID | College Name |
 | :--- | :--- | :--- |
+| Riddhi Lahoti | riddhilahoti-12 | KLH University , Hyderabad |
 | Sameer | s4meer-dev | KLH University |
-
 | Saurav Kumar Singh | sauravkrsingh19 | KIIT |
 | Saurabh Kumar Verma | heysaurabhdev-tech | IIIT Allahabad |
 | Sanvi Sanjeev Chavan | sanvichavan115-png | Universal AI University |

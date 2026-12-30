@@ -7,6 +7,7 @@ January Phase Contributors
 
 | Name | GitHub ID | College Name |
 | :--- | :--- | :--- |
+| Sumit Patil | sumitjp07 | Pimpri-Chinchwad University, Pune |
 | Riddhi Lahoti | riddhilahoti-12 | KLH University , Hyderabad |
 | Sameer | s4meer-dev | KLH University |
 | Saurav Kumar Singh | sauravkrsingh19 | KIIT |

@@ -7,6 +7,7 @@ January Phase Contributors
 
 | Name | GitHub ID | College Name |
 | :--- | :--- | :--- |
+| Saurav Kumar Singh | sauravkrsingh19 | KIIT |
 | Saurabh Kumar Verma | heysaurabhdev-tech | IIIT Allahabad |
 | Sanvi Sanjeev Chavan | sanvichavan115-png | Universal AI University |
 <!-- ADD ABOVE THIS -->

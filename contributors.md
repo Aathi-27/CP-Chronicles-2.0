@@ -5,8 +5,15 @@ Add your details below in the exact format shown in the example comment before o
 
 January Phase Contributors
 
+| Name | GitHub ID | College Name |
+| :--- | :--- | :--- |
 | Aditya Dhaked| dhkd-aditya | IIIT Jabalpur |
-
+| Sumit Patil | sumitjp07 | Pimpri-Chinchwad University, Pune |
+| Riddhi Lahoti | riddhilahoti-12 | KLH University , Hyderabad |
+| Sameer | s4meer-dev | KLH University |
+| Saurav Kumar Singh | sauravkrsingh19 | KIIT |
+| Saurabh Kumar Verma | heysaurabhdev-tech | IIIT Allahabad |
+| Sanvi Sanjeev Chavan | sanvichavan115-png | Universal AI University |
 <!-- ADD ABOVE THIS -->
 <!-- example | Your Name | your-github-username | Your College Name | -->
 

@@ -7,6 +7,7 @@ January Phase Contributors
 
 | Name | GitHub ID | College Name |
 | :--- | :--- | :--- |
+| Nali Pravallika | nalipravallika652-byte | Anil Neerukonda Institute of Technology and Sciences |
 | Sameer Pinjari | samalpha4 | IIIT Allahabad |
 | Krish| KRISHH-33| IIIT Allahbad |
 | Aditya Dhaked| dhkd-aditya | IIIT Jabalpur |

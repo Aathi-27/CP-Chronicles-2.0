@@ -1,7 +1,8 @@
 // Approach: Bottom-up bitmask dynamic programming.
 // Track the minimum rides and the weight of the last ride.
 // Time Complexity: O(n * 2^n)
-// Space Complexity: O(2^n)#include <iostream>
+// Space Complexity: O(2^n)
+#include <iostream>
 #include <vector>
 #include <algorithm>
 #include <utility>

@@ -19,6 +19,11 @@ January Phase Contributors
 | Sanvi Sanjeev Chavan | sanvichavan115-png | Universal AI University |
 | Paritosh Kushwaha | kparitosh07 | Ajay Kumar Garg Engineering College Ghaziabad |
 | Lakshana Devi M. | lakshanadevi70 | St. Joseph's Institute of Technology|
+| Neer Patel | neerpatel2255 | VIT Chennai |
+| Siddhesh Gawade | SiddheshCodes4554 | Ajeenkya DY Patil University |
+| Arnav Sharma | arnav3367103-jpg | IIIT Allahabad |
+| Aritra Maji | aristra-byte | IIIT Allahabad |
+| Siddharth kumar jha | YONKO-SID | Dr Akhilesh Das Gupta College of Professional Studies |
 <!-- ADD ABOVE THIS -->
 <!-- example | Your Name | your-github-username | Your College Name | -->
 
@@ -114,6 +119,8 @@ December Phase Contributors
 | Neer Patel | neerpatel2255 | VIT Chennai |
 | Sameer | s4meer-dev | KLH University |
 | Subham Kundu | SK-boolean | TMSL |
+| Pravin G | PRAVIN-952006 | SSN College of Engineering, Chennai |
+
 
 <!-- ADD ABOVE THIS -->
 <!-- example | Your Name | your-github-username | Your College Name | -->
